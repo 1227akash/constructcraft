@@ -1,17 +1,14 @@
 # ConstructCraft
 
-[![CI](https://github.com/francisreboucas/constructcraft/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/francisreboucas/constructcraft/actions/workflows/ci.yml)
+[![CI](https://github.com/1227akash/constructcraft/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/1227akash/constructcraft/actions/workflows/ci.yml)
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](LICENSE)
 [![Rust 2024](https://img.shields.io/badge/rust-2024_edition-orange.svg?logo=rust)](https://www.rust-lang.org/)
 [![IFC4](https://img.shields.io/badge/IFC-IFC4_export_%C2%B7_IFC2X3%2FIFC4_import-0a7bbb.svg)](https://technical.buildingsmart.org/standards/ifc/)
 [![Platforms](https://img.shields.io/badge/platforms-Windows_%C2%B7_macOS_%C2%B7_Linux-lightgrey.svg)](#download)
-[![DCO](https://img.shields.io/badge/DCO-signed--off-brightgreen.svg)](CONTRIBUTING.md)
-[![Discord](https://img.shields.io/badge/Discord-join-5865F2.svg?logo=discord&logoColor=white)](https://discord.gg/y8ySJZjpK)
-[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa.svg?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/francisreboucas)
 
 Free and open source **Building Information Modeling (BIM)** software, written in Rust and independent of any commercial vendor.
 
-**[Download](#download)** · [Português (Brasil)](README.pt-BR.md) · [Discord](https://discord.gg/y8ySJZjpK) · [Contributing](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md)
+**[Download](#download)** · [Português (Brasil)](README.pt-BR.md) · [Security](SECURITY.md)
 
 A single parametric model is the source of truth. Floor plans, ceiling plans, sections, elevations, 3D views, legends, schedules and sheets are *queries* over that model and update automatically after every change.
 
@@ -21,17 +18,17 @@ Free, with no account. Each link downloads the newest release:
 
 | System | Download | Install |
 |---|---|---|
-| **Windows** (x64) | [**Installer (.msi)**](https://github.com/francisreboucas/constructcraft/releases/latest/download/constructcraft-x86_64.msi) | Run it. It installs under Program Files with a Start menu shortcut, opens `.ccad` files, and optionally adds `ccad` to the PATH. Newer versions upgrade it in place. |
-| **macOS**, Apple silicon | [**Disk image (.dmg)**](https://github.com/francisreboucas/constructcraft/releases/latest/download/constructcraft-aarch64-apple-darwin.dmg) | Drag *ConstructCraft* to *Applications*. |
-| **macOS**, Intel | [**Disk image (.dmg)**](https://github.com/francisreboucas/constructcraft/releases/latest/download/constructcraft-x86_64-apple-darwin.dmg) | Drag *ConstructCraft* to *Applications*. |
-| **Linux**, x86_64 | [**AppImage**](https://github.com/francisreboucas/constructcraft/releases/latest/download/constructcraft-x86_64.AppImage) · [Debian/Ubuntu (.deb)](https://github.com/francisreboucas/constructcraft/releases/latest/download/constructcraft_amd64.deb) | AppImage: `chmod +x` it and run it. `.deb`: `sudo apt install ./constructcraft_amd64.deb`. |
-| **Linux**, arm64 | [**AppImage**](https://github.com/francisreboucas/constructcraft/releases/latest/download/constructcraft-aarch64.AppImage) · [Debian/Ubuntu (.deb)](https://github.com/francisreboucas/constructcraft/releases/latest/download/constructcraft_arm64.deb) | AppImage: `chmod +x` it and run it. `.deb`: `sudo apt install ./constructcraft_arm64.deb`. |
+| **Windows** (x64) | [**Installer (.msi)**](https://github.com/1227akash/constructcraft/releases/latest/download/constructcraft-x86_64.msi) | Run it. It installs under Program Files with a Start menu shortcut, opens `.ccad` files, and optionally adds `ccad` to the PATH. Newer versions upgrade it in place. |
+| **macOS**, Apple silicon | [**Disk image (.dmg)**](https://github.com/1227akash/constructcraft/releases/latest/download/constructcraft-aarch64-apple-darwin.dmg) | Drag *ConstructCraft* to *Applications*. |
+| **macOS**, Intel | [**Disk image (.dmg)**](https://github.com/1227akash/constructcraft/releases/latest/download/constructcraft-x86_64-apple-darwin.dmg) | Drag *ConstructCraft* to *Applications*. |
+| **Linux**, x86_64 | [**AppImage**](https://github.com/1227akash/constructcraft/releases/latest/download/constructcraft-x86_64.AppImage) · [Debian/Ubuntu (.deb)](https://github.com/1227akash/constructcraft/releases/latest/download/constructcraft_amd64.deb) | AppImage: `chmod +x` it and run it. `.deb`: `sudo apt install ./constructcraft_amd64.deb`. |
+| **Linux**, arm64 | [**AppImage**](https://github.com/1227akash/constructcraft/releases/latest/download/constructcraft-aarch64.AppImage) · [Debian/Ubuntu (.deb)](https://github.com/1227akash/constructcraft/releases/latest/download/constructcraft_arm64.deb) | AppImage: `chmod +x` it and run it. `.deb`: `sudo apt install ./constructcraft_arm64.deb`. |
 
 Which Mac? In the Apple menu, *About This Mac* shows a *Chip* line with *Apple M…* on Apple silicon and a *Processor* line naming Intel on Intel Macs. The [download page](https://constructcraft.net/#download) picks the file for your system.
 
 Both Linux packages register the desktop entry and icon; the `.deb` also registers the `.ccad` file type and puts `ccad` in `/usr/bin`. The Linux builds need glibc 2.35 or later (Ubuntu 22.04, Debian 12 and newer) and a Vulkan or OpenGL driver.
 
-The [latest release](https://github.com/francisreboucas/constructcraft/releases/latest) page has every file, also the portable Windows `.zip`, the `.tar.gz` archives (the macOS one also has `ccad`) and a `SHA256SUMS.txt` to check them against. [Older releases](https://github.com/francisreboucas/constructcraft/releases) stay there too.
+The [latest release](https://github.com/1227akash/constructcraft/releases/latest) page has every file, also the portable Windows `.zip`, the `.tar.gz` archives (the macOS one also has `ccad`) and a `SHA256SUMS.txt` to check them against. [Older releases](https://github.com/1227akash/constructcraft/releases) stay there too.
 
 **First launch.** The Windows installer and executables are code-signed (see the [code signing policy](#code-signing-policy)); while the certificate builds its reputation, SmartScreen may still warn: choose *More info → Run anyway*. The macOS builds are not signed yet. On macOS, Gatekeeper blocks the first launch: right-click (Control-click) the app and choose *Open*, or, on macOS 15 and later, open it once and then click *Open Anyway* in *System Settings → Privacy & Security*.
 
@@ -136,7 +133,7 @@ Translations live in `assets/i18n/*.ftl`. A test ensures every language has the 
 
 ## Component library
 
-[ConstructCraft Components](https://github.com/francisreboucas/constructcraft-components) is a free library of ready-made `.ccomp` components: furniture, casework, plumbing fixtures, electrical devices and lighting, each with several sizes as types. Plumbing fixtures carry their drainage fixture units and supply weights, and electrical devices their kind and load, so pipes and circuits are sized with them. Load a file with `component_load` (or `ccad -p house.ccad --save run component_load path=…`) and place it with the *Component* tool (CM). Every file is built and checked by `ccad` itself; see the [catalog](https://github.com/francisreboucas/constructcraft-components/blob/main/CATALOG.md) and how to [contribute a component](https://github.com/francisreboucas/constructcraft-components/blob/main/CONTRIBUTING.md). The library is published at [3D CraftHouse](https://3dcrafthouse.constructcraft.net), with a 3D preview of every component, and the app lists and downloads it under *Insert → Component Library → 3D CraftHouse*.
+[ConstructCraft Components](https://github.com/1227akash/constructcraft-components) is a free library of ready-made `.ccomp` components: furniture, casework, plumbing fixtures, electrical devices and lighting, each with several sizes as types. Plumbing fixtures carry their drainage fixture units and supply weights, and electrical devices their kind and load, so pipes and circuits are sized with them. Load a file with `component_load` (or `ccad -p house.ccad --save run component_load path=…`) and place it with the *Component* tool (CM). Every file is built and checked by `ccad` itself; see the [catalog](https://github.com/1227akash/constructcraft-components/blob/main/CATALOG.md) and how to [contribute a component](https://github.com/1227akash/constructcraft-components/blob/main/CONTRIBUTING.md). The library is published at [3D CraftHouse](https://3dcrafthouse.constructcraft.net), with a 3D preview of every component, and the app lists and downloads it under *Insert → Component Library → 3D CraftHouse*.
 
 ## Coming from Revit?
 
@@ -238,7 +235,7 @@ cargo run -p cc_ifc --example export_ifc -- examples/casa_simples.ccad casa_simp
 python scripts/validate_ifc.py casa_simples.ifc
 ```
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the workflow and project rules.
+
 
 ## Roadmap
 
@@ -247,28 +244,14 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the workflow and project rules.
 - Run a macro as a single undo step; parameters in macros.
 - Material textures.
 
-## Support the project
-
-ConstructCraft is free and developed in spare time. If it is useful to you, you can sponsor its development on [GitHub Sponsors](https://github.com/sponsors/francisreboucas):
-
-<a href="https://github.com/sponsors/francisreboucas"><img src="https://img.shields.io/badge/Sponsor_on_GitHub-%E2%9D%A4-ea4aaa.svg?logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub" height="32"></a>
-
-A coffee also helps keep the work going:
-
-<a href="https://www.buymeacoffee.com/francisreboucas"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="48"></a>
-
-Or scan the QR code:
-
-<a href="https://www.buymeacoffee.com/francisreboucas"><img src="docs/images/buymeacoffee-qr.jpeg" alt="QR code for the Buy Me a Coffee page" width="150"></a>
-
 ## Code signing policy
 
 Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org).
 
-The Windows files of each [release](https://github.com/francisreboucas/constructcraft/releases) (`constructcraft.exe`, `ccad.exe`, the portable `.zip` and the `.msi` installer) are built from this repository by the [release workflow](.github/workflows/release.yml) on GitHub-hosted runners and signed through SignPath; nothing built elsewhere is signed.
+The Windows files of each [release](https://github.com/1227akash/constructcraft/releases) (`constructcraft.exe`, `ccad.exe`, the portable `.zip` and the `.msi` installer) are built from this repository by the [release workflow](.github/workflows/release.yml) on GitHub-hosted runners and signed through SignPath; nothing built elsewhere is signed.
 
-- Committers and reviewers: the [members of this repository](https://github.com/francisreboucas/constructcraft/graphs/contributors); changes from outside contributors are reviewed before they are merged.
-- Approvers: [Francis Rebouças](https://github.com/francisreboucas) approves each signing request.
+- Committers and reviewers: the [members of this repository](https://github.com/1227akash/constructcraft/graphs/contributors); changes from outside contributors are reviewed before they are merged.
+- Approvers: [Francis Rebouças](https://github.com/1227akash) approves each signing request.
 
 **Privacy.** This program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it. The exceptions, all of which can be turned off or are only made on request: the update check (at most once a day, an HTTPS request to the GitHub releases API; off in *About*, or with the `CONSTRUCTCAD_NO_UPDATE_CHECK` environment variable), and the map, address search and terrain features of *Site Location*, the online component library and plugin downloads, which reach their services only when the user opens or uses them.
 
